@@ -37,7 +37,7 @@ export default function MapFooter() {
               SGT
             </div>
             <div className="flex flex-col">
-              <span className="font-display text-base font-extrabold tracking-tight text-white leading-tight">
+              <span className="font-display text-base font-extrabold tracking-tight text-on-background leading-tight">
                 {COMPANY.name}
               </span>
               <span className="font-mono text-[9px] text-steel tracking-[0.2em] uppercase mt-0.5">
@@ -56,7 +56,7 @@ export default function MapFooter() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn SGT"
-              className="p-2.5 bg-surface hover:bg-surface-raised text-steel hover:text-white rounded-lg transition-all border border-line-soft"
+              className="p-2.5 bg-surface hover:bg-surface-raised text-steel hover:text-on-background rounded-lg transition-all border border-line-soft"
             >
               <Linkedin className="w-4 h-4" />
             </a>
@@ -65,7 +65,7 @@ export default function MapFooter() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Kanal video SGT"
-              className="p-2.5 bg-surface hover:bg-surface-raised text-steel hover:text-white rounded-lg transition-all border border-line-soft"
+              className="p-2.5 bg-surface hover:bg-surface-raised text-steel hover:text-on-background rounded-lg transition-all border border-line-soft"
             >
               <Globe className="w-4 h-4" />
             </a>
@@ -74,7 +74,7 @@ export default function MapFooter() {
 
         {/* Kolom 2: Navigasi */}
         <div>
-          <h4 className="font-display text-sm font-bold text-white mb-6">Navigasi</h4>
+          <h4 className="font-display text-sm font-bold text-on-background mb-6">Navigasi</h4>
           <ul className="space-y-3.5 text-sm font-sans">
             {quickLinks.map((link) => (
               <li key={link.name}>
@@ -91,7 +91,7 @@ export default function MapFooter() {
 
         {/* Kolom 3: Kontak */}
         <div className="space-y-6">
-          <h4 className="font-display text-sm font-bold text-white">Hubungi Kami</h4>
+          <h4 className="font-display text-sm font-bold text-on-background">Hubungi Kami</h4>
           <ul className="space-y-4 text-sm font-sans">
             <li className="flex items-start gap-3">
               <MapPin className="w-5 h-5 text-electric-blue shrink-0 mt-0.5" />
@@ -102,7 +102,7 @@ export default function MapFooter() {
                 <Phone className="w-5 h-5 text-electric-blue shrink-0 mt-0.5" />
                 <span>
                   <span className="block text-xs text-steel/80">{contact.name}</span>
-                  <a href={contact.phoneHref} className="hover:text-white transition-colors">
+                  <a href={contact.phoneHref} className="hover:text-on-background transition-colors">
                     {contact.phoneDisplay}
                   </a>
                 </span>
@@ -112,7 +112,7 @@ export default function MapFooter() {
               <Mail className="w-5 h-5 text-electric-blue shrink-0" />
               <a
                 href={`mailto:${COMPANY.email}`}
-                className="hover:text-white transition-colors"
+                className="hover:text-on-background transition-colors"
               >
                 {COMPANY.email}
               </a>
@@ -143,14 +143,14 @@ export default function MapFooter() {
 
         {/* Kolom 4: Area layanan */}
         <div className="space-y-6">
-          <h4 className="font-display text-sm font-bold text-white">Area Layanan</h4>
+          <h4 className="font-display text-sm font-bold text-on-background">Area Layanan</h4>
           <ul className="space-y-4">
             {serviceAreas.map((item) => (
               <li
                 key={item.area}
                 className="bg-surface border border-line-soft rounded-xl p-4 space-y-1"
               >
-                <span className="font-display text-sm font-bold text-white block">
+                <span className="font-display text-sm font-bold text-on-background block">
                   {item.area}
                 </span>
                 <span className="font-sans text-xs text-steel leading-relaxed block">

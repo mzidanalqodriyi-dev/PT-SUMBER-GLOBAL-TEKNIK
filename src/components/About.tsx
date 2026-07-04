@@ -39,7 +39,7 @@ export default function About() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           <div className="lg:col-span-5 space-y-5">
             <span className="kicker block">Tentang Kami</span>
-            <h2 className="font-display text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-white tracking-tight leading-tight">
+            <h2 className="font-display text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-on-background tracking-tight leading-tight">
               Berawal dari lapangan, dibangun di atas integritas.
             </h2>
             <div className="w-14 h-[3px] bg-electric-blue rounded-full" />
@@ -48,8 +48,8 @@ export default function About() {
           <div className="lg:col-span-7 space-y-6 font-sans text-steel leading-relaxed text-[15px] sm:text-base">
             <p>
               PT Sumber Global Teknik (SGT) didirikan pada tahun 2018 oleh dua engineer
-              berpengalaman, <span className="text-white font-semibold">M. Didin Badarrudin</span> dan{' '}
-              <span className="text-white font-semibold">Andri Irwansyah</span>, yang telah menekuni dunia
+              berpengalaman, <span className="text-on-background font-semibold">M. Didin Badarrudin</span> dan{' '}
+              <span className="text-on-background font-semibold">Andri Irwansyah</span>, yang telah menekuni dunia
               compressor industri sejak 2007 di perusahaan-perusahaan besar seperti Atlas
               Copco, BOGE Compressor, dan ABC Compressors.
             </p>
@@ -61,7 +61,7 @@ export default function About() {
             </p>
             <p>
               SGT lahir untuk mengubah praktik itu, dengan satu filosofi sederhana:{' '}
-              <span className="text-white font-semibold">
+              <span className="text-on-background font-semibold">
                 engineering harus berdasarkan kondisi mesin, bukan berdasarkan banyaknya
                 spare part yang dijual.
               </span>{' '}
@@ -74,7 +74,7 @@ export default function About() {
         {/* Lima pilar DNA perusahaan */}
         <div className="space-y-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-line-soft pb-6">
-            <h3 className="font-display text-2xl font-bold text-white tracking-tight">
+            <h3 className="font-display text-2xl font-bold text-on-background tracking-tight">
               Lima Pilar Kerja Kami
             </h3>
             <p className="font-sans text-sm text-steel max-w-md">
@@ -97,7 +97,7 @@ export default function About() {
                   <div className="w-11 h-11 rounded-lg bg-navy/60 border border-line flex items-center justify-center text-electric-blue mb-5 group-hover:bg-electric-blue group-hover:text-white transition-all duration-300">
                     <Icon className="w-5 h-5" />
                   </div>
-                  <h4 className="font-display text-base font-bold text-white mb-2">
+                  <h4 className="font-display text-base font-bold text-on-background mb-2">
                     {pillar.title}
                   </h4>
                   <p className="font-sans text-[13px] text-steel leading-relaxed">
@@ -117,9 +117,9 @@ export default function About() {
             <p className="font-display text-xl sm:text-2xl font-semibold text-steel-light leading-relaxed">
               Menjadi perusahaan engineering compressor industri terpercaya di Indonesia
               dan Asia — dikenal karena{' '}
-              <span className="text-white">integritas</span>,{' '}
-              <span className="text-white">kompetensi teknis</span>, dan{' '}
-              <span className="text-white">solusi maintenance yang efisien</span>.
+              <span className="text-on-background">integritas</span>,{' '}
+              <span className="text-on-background">kompetensi teknis</span>, dan{' '}
+              <span className="text-on-background">solusi maintenance yang efisien</span>.
             </p>
           </div>
         </div>

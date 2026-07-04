@@ -29,7 +29,7 @@ export default function Industries() {
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10 space-y-14">
         <div className="text-center max-w-2xl mx-auto space-y-5">
           <span className="kicker block">Industri yang Kami Layani</span>
-          <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
+          <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-on-background tracking-tight leading-tight">
             Compressor adalah jantung produksi — di industri mana pun.
           </h2>
           <p className="font-sans text-base text-steel leading-relaxed">
@@ -53,7 +53,7 @@ export default function Industries() {
                 <div className="w-11 h-11 rounded-lg bg-navy/60 border border-line flex items-center justify-center text-electric-blue shrink-0 group-hover:bg-electric-blue group-hover:text-white transition-all duration-300">
                   <Icon className="w-5 h-5" />
                 </div>
-                <span className="font-display text-[15px] font-bold text-white leading-snug">
+                <span className="font-display text-[15px] font-bold text-on-background leading-snug">
                   {industry.name}
                 </span>
               </motion.div>

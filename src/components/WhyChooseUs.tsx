@@ -43,7 +43,7 @@ export default function WhyChooseUs() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
           <div className="lg:col-span-7 space-y-5">
             <span className="kicker block">Mengapa SGT</span>
-            <h2 className="font-display text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-white tracking-tight leading-tight">
+            <h2 className="font-display text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-on-background tracking-tight leading-tight">
               Solusi terbaik bukan yang paling mahal — melainkan yang paling tepat.
             </h2>
           </div>
@@ -70,7 +70,7 @@ export default function WhyChooseUs() {
                 <div className="w-12 h-12 rounded-lg bg-navy/60 border border-line flex items-center justify-center text-electric-blue mb-6 group-hover:bg-electric-blue group-hover:text-white transition-all duration-300">
                   <Icon className="w-5.5 h-5.5" />
                 </div>
-                <h3 className="font-display text-lg font-bold text-white mb-3">
+                <h3 className="font-display text-lg font-bold text-on-background mb-3">
                   {item.title}
                 </h3>
                 <p className="font-sans text-sm text-steel leading-relaxed">{item.desc}</p>

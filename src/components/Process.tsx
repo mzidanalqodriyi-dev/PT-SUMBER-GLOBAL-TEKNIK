@@ -36,7 +36,7 @@ export default function Process() {
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10 space-y-16">
         <div className="max-w-2xl space-y-5">
           <span className="kicker block">Pendekatan Kami</span>
-          <h2 className="font-display text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-white tracking-tight leading-tight">
+          <h2 className="font-display text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-on-background tracking-tight leading-tight">
             Inspeksi dulu, rekomendasi kemudian.
           </h2>
           <p className="font-sans text-base text-steel leading-relaxed">
@@ -66,7 +66,7 @@ export default function Process() {
                     {step.no}
                   </span>
                 </div>
-                <h3 className="font-display text-lg font-bold text-white mb-2.5">
+                <h3 className="font-display text-lg font-bold text-on-background mb-2.5">
                   {step.title}
                 </h3>
                 <p className="font-sans text-sm text-steel leading-relaxed">{step.desc}</p>
@@ -89,13 +89,13 @@ export default function Process() {
             </div>
           </div>
           <div className="lg:col-span-10 space-y-3">
-            <h3 className="font-display text-xl sm:text-2xl font-bold text-white">
+            <h3 className="font-display text-xl sm:text-2xl font-bold text-on-background">
               Repair Before Replace
             </h3>
             <p className="font-sans text-sm sm:text-[15px] text-steel-light leading-relaxed max-w-3xl">
               Valve dan spare part yang secara teknis masih memungkinkan akan kami
               perbaiki terlebih dahulu. Hasil repair menargetkan pemulihan kualitas hingga{' '}
-              <span className="text-white font-semibold">70–80% dari kondisi baru</span>{' '}
+              <span className="text-on-background font-semibold">70–80% dari kondisi baru</span>{' '}
               dengan biaya yang jauh lebih rendah dibanding penggantian — sehingga anggaran
               maintenance Anda terpakai hanya untuk yang benar-benar diperlukan.
             </p>

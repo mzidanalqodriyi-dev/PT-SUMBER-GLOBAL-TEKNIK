@@ -97,7 +97,7 @@ export default function Projects() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
           <div className="lg:col-span-7 space-y-5">
             <span className="kicker block">Pengalaman Proyek</span>
-            <h2 className="font-display text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-white tracking-tight leading-tight">
+            <h2 className="font-display text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-on-background tracking-tight leading-tight">
               Dipercaya di dalam dan luar negeri.
             </h2>
           </div>
@@ -127,14 +127,14 @@ export default function Projects() {
               <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
 
               <div className="absolute top-6 right-6 w-10 h-10 rounded-lg bg-background/80 backdrop-blur-md border border-line flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
-                <ArrowUpRight className="w-4.5 h-4.5 text-white" />
+                <ArrowUpRight className="w-4.5 h-4.5 text-on-background" />
               </div>
 
               <div className="relative z-10 space-y-3">
                 <span className="inline-block font-mono text-[10px] font-semibold text-electric-blue tracking-widest uppercase bg-navy/70 border border-line px-2.5 py-1 rounded-md">
                   {project.category}
                 </span>
-                <h3 className="font-display text-xl font-extrabold text-white leading-snug group-hover:text-electric-blue transition-colors duration-300">
+                <h3 className="font-display text-xl font-extrabold text-on-background leading-snug group-hover:text-electric-blue transition-colors duration-300">
                   {project.title}
                 </h3>
                 <p className="flex items-center gap-1.5 text-[13px] text-steel font-sans">
@@ -175,7 +175,7 @@ export default function Projects() {
                 <div className="absolute inset-0 bg-gradient-to-t from-surface to-transparent" />
                 <button
                   onClick={() => setSelectedProject(null)}
-                  className="absolute top-4 right-4 p-2 bg-background/70 backdrop-blur-md text-steel hover:text-white border border-line rounded-lg transition-colors cursor-pointer"
+                  className="absolute top-4 right-4 p-2 bg-background/70 backdrop-blur-md text-steel hover:text-on-background border border-line rounded-lg transition-colors cursor-pointer"
                   aria-label="Tutup"
                 >
                   <X className="w-5 h-5" />
@@ -185,7 +185,7 @@ export default function Projects() {
               <div className="p-8 overflow-y-auto space-y-6">
                 <div className="space-y-2">
                   <span className="kicker block">{selectedProject.category}</span>
-                  <h3 className="font-display text-2xl font-extrabold text-white tracking-tight">
+                  <h3 className="font-display text-2xl font-extrabold text-on-background tracking-tight">
                     {selectedProject.title}
                   </h3>
                   <div className="flex flex-wrap gap-x-6 gap-y-1.5 pt-1 text-[13px] text-steel font-sans">
@@ -205,7 +205,7 @@ export default function Projects() {
                 </p>
 
                 <div className="space-y-3">
-                  <h4 className="font-display text-sm font-bold text-white">
+                  <h4 className="font-display text-sm font-bold text-on-background">
                     Lingkup Pekerjaan
                   </h4>
                   <ul className="space-y-2.5">
@@ -223,7 +223,7 @@ export default function Projects() {
                 <div className="pt-4 border-t border-line-soft flex justify-end">
                   <button
                     onClick={() => setSelectedProject(null)}
-                    className="px-6 py-3 bg-transparent hover:bg-white/5 border border-line text-steel hover:text-white font-display text-sm font-bold rounded-md transition-all cursor-pointer"
+                    className="px-6 py-3 bg-transparent hover:bg-on-background/5 border border-line text-steel hover:text-on-background font-display text-sm font-bold rounded-md transition-all cursor-pointer"
                   >
                     Tutup
                   </button>

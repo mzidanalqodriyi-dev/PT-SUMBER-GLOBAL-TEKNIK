@@ -8,6 +8,10 @@ interface NavbarProps {
   activeSection: string;
 }
 
+type Theme = 'dark' | 'light';
+
+const THEME_STORAGE_KEY = 'sgt-theme';
+
 /* Logo mark: huruf G minimalis terinspirasi rotor compressor */
 function LogoMark() {
   return (
@@ -24,30 +28,47 @@ function LogoMark() {
   );
 }
 
+/* Tombol pengalih tema terang/gelap */
+function ThemeToggle({ theme, onToggle }: { theme: Theme; onToggle: () => void }) {
+  const isDark = theme === 'dark';
+  return (
+    <button
+      onClick={onToggle}
+      aria-label={isDark ? 'Aktifkan mode terang' : 'Aktifkan mode gelap'}
+      title={isDark ? 'Mode terang' : 'Mode gelap'}
+      className="p-2.5 rounded-md border border-line bg-surface/60 text-steel hover:text-electric-blue hover:border-electric-blue/40 transition-colors duration-300 cursor-pointer"
+    >
+      <motion.span
+        key={theme}
+        initial={{ rotate: -90, opacity: 0 }}
+        animate={{ rotate: 0, opacity: 1 }}
+        transition={{ duration: 0.3 }}
+        className="block"
+      >
+        {isDark ? <Sun className="w-4.5 h-4.5" /> : <Moon className="w-4.5 h-4.5" />}
+      </motion.span>
+    </button>
+  );
+}
+
 export default function Navbar({ onOpenConsultation, activeSection }: NavbarProps) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [theme, setTheme] = useState<'dark' | 'light'>(() => {
-    if (typeof window !== 'undefined') {
-      const stored = localStorage.getItem('theme');
-      if (stored === 'light' || stored === 'dark') return stored;
-      return 'dark';
-    }
-    return 'dark';
-  });
-
-  useEffect(() => {
-    const root = window.document.documentElement;
-    if (theme === 'light') {
-      root.classList.add('light');
-    } else {
-      root.classList.remove('light');
-    }
-    localStorage.setItem('theme', theme);
-  }, [theme]);
+  const [theme, setTheme] = useState<Theme>(() =>
+    typeof document !== 'undefined' && document.documentElement.classList.contains('light')
+      ? 'light'
+      : 'dark'
+  );
 
   const toggleTheme = () => {
-    setTheme((prev) => (prev === 'light' ? 'dark' : 'light'));
+    const next: Theme = theme === 'dark' ? 'light' : 'dark';
+    setTheme(next);
+    document.documentElement.classList.toggle('light', next === 'light');
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, next);
+    } catch {
+      // penyimpanan tidak tersedia — abaikan, tema tetap berubah untuk sesi ini
+    }
   };
 
   useEffect(() => {
@@ -75,7 +96,7 @@ export default function Navbar({ onOpenConsultation, activeSection }: NavbarProp
     <nav
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 border-b ${
         isScrolled
-          ? 'bg-background/90 backdrop-blur-xl py-3 border-line-soft shadow-2xl shadow-black/40'
+          ? 'bg-background/90 backdrop-blur-xl py-3 border-line-soft shadow-lg shadow-black/20'
           : 'bg-transparent py-5 border-transparent'
       }`}
     >
@@ -84,7 +105,7 @@ export default function Navbar({ onOpenConsultation, activeSection }: NavbarProp
         <a href="#beranda" onClick={(e) => handleLinkClick(e, '#beranda')} className="flex items-center gap-3 group">
           <LogoMark />
           <div className="flex flex-col">
-            <span className="font-display text-lg font-extrabold tracking-tight text-white leading-none">
+            <span className="font-display text-lg font-extrabold tracking-tight text-on-background leading-none">
               {COMPANY.shortName}
               <span className="text-electric-blue">.</span>
             </span>
@@ -115,16 +136,8 @@ export default function Navbar({ onOpenConsultation, activeSection }: NavbarProp
             })}
           </ul>
 
-          <div className="flex items-center gap-4">
-            <button
-              onClick={toggleTheme}
-              className="p-2 text-steel hover:text-on-background bg-transparent hover:bg-surface-raised rounded-lg border border-line transition-all duration-300 cursor-pointer flex items-center justify-center"
-              aria-label="Ubah tema"
-              title={theme === 'light' ? 'Ganti ke mode gelap' : 'Ganti ke mode terang'}
-            >
-              {theme === 'light' ? <Moon className="w-4.5 h-4.5" /> : <Sun className="w-4.5 h-4.5" />}
-            </button>
-
+          <div className="flex items-center gap-3">
+            <ThemeToggle theme={theme} onToggle={toggleTheme} />
             <button
               onClick={onOpenConsultation}
               className="px-5 py-2.5 bg-electric-blue hover:bg-electric-dim text-white font-display text-[13px] font-bold rounded-md transition-all duration-300 flex items-center gap-2 cursor-pointer shadow-lg shadow-electric-blue/20"
@@ -137,20 +150,12 @@ export default function Navbar({ onOpenConsultation, activeSection }: NavbarProp
 
         {/* Mobile */}
         <div className="flex lg:hidden items-center gap-2">
+          <ThemeToggle theme={theme} onToggle={toggleTheme} />
           <button
             onClick={onOpenConsultation}
             className="px-3.5 py-2 bg-electric-blue/10 hover:bg-electric-blue/20 text-electric-blue font-display text-xs font-bold rounded-md transition-all border border-electric-blue/25 cursor-pointer"
           >
             Konsultasi
-          </button>
-
-          <button
-            onClick={toggleTheme}
-            className="p-2 text-steel hover:text-on-background bg-transparent hover:bg-surface-raised rounded-lg border border-line transition-all duration-300 cursor-pointer flex items-center justify-center"
-            aria-label="Ubah tema"
-            title={theme === 'light' ? 'Ganti ke mode gelap' : 'Ganti ke mode terang'}
-          >
-            {theme === 'light' ? <Moon className="w-4.5 h-4.5" /> : <Sun className="w-4.5 h-4.5" />}
           </button>
 
           <button

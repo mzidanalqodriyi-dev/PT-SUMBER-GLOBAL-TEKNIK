@@ -170,7 +170,7 @@ export default function Services({ onSelectServiceForConsultation }: ServicesPro
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
           <div className="lg:col-span-7 space-y-5">
             <span className="kicker block">Layanan Kami</span>
-            <h2 className="font-display text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-white tracking-tight leading-tight">
+            <h2 className="font-display text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-on-background tracking-tight leading-tight">
               Satu mitra untuk seluruh kebutuhan compressor Anda.
             </h2>
           </div>
@@ -199,7 +199,7 @@ export default function Services({ onSelectServiceForConsultation }: ServicesPro
                   <div className="w-11 h-11 rounded-lg bg-navy/60 border border-line flex items-center justify-center text-electric-blue group-hover:bg-electric-blue group-hover:text-white transition-all duration-300">
                     <Icon className="w-5 h-5" />
                   </div>
-                  <h3 className="font-display text-[15px] font-bold text-white leading-snug">
+                  <h3 className="font-display text-[15px] font-bold text-on-background leading-snug">
                     {service.title}
                   </h3>
                   <p className="font-sans text-[13px] text-steel leading-relaxed">
@@ -241,7 +241,7 @@ export default function Services({ onSelectServiceForConsultation }: ServicesPro
             >
               <button
                 onClick={() => setSelectedService(null)}
-                className="absolute top-5 right-5 p-2 text-steel hover:text-white hover:bg-white/5 rounded-lg transition-colors cursor-pointer"
+                className="absolute top-5 right-5 p-2 text-steel hover:text-on-background hover:bg-on-background/5 rounded-lg transition-colors cursor-pointer"
                 aria-label="Tutup"
               >
                 <X className="w-5 h-5" />
@@ -250,7 +250,7 @@ export default function Services({ onSelectServiceForConsultation }: ServicesPro
               <div className="space-y-6">
                 <div className="space-y-2">
                   <span className="kicker block">Cakupan Kerja</span>
-                  <h4 className="font-display text-2xl font-extrabold text-white tracking-tight">
+                  <h4 className="font-display text-2xl font-extrabold text-on-background tracking-tight">
                     {activeService.title}
                   </h4>
                   <p className="font-sans text-sm text-steel leading-relaxed">
@@ -282,7 +282,7 @@ export default function Services({ onSelectServiceForConsultation }: ServicesPro
                   </button>
                   <button
                     onClick={() => setSelectedService(null)}
-                    className="px-6 py-3.5 bg-transparent hover:bg-white/5 border border-line text-steel hover:text-white font-display text-sm font-bold rounded-md transition-all cursor-pointer"
+                    className="px-6 py-3.5 bg-transparent hover:bg-on-background/5 border border-line text-steel hover:text-on-background font-display text-sm font-bold rounded-md transition-all cursor-pointer"
                   >
                     Kembali
                   </button>

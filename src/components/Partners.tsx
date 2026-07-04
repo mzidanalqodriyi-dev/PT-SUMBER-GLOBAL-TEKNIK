@@ -31,7 +31,7 @@ export default function Partners() {
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10 space-y-16">
         <div className="text-center max-w-2xl mx-auto space-y-5">
           <span className="kicker block">Merek yang Kami Tangani</span>
-          <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
+          <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-on-background tracking-tight leading-tight">
             Berpengalaman lintas merek compressor kelas dunia.
           </h2>
           <p className="font-sans text-base text-steel leading-relaxed">
@@ -52,7 +52,7 @@ export default function Partners() {
               transition={{ duration: 0.4, delay: i * 0.06 }}
               className="bg-background border border-line-soft hover:border-electric-blue/40 rounded-xl p-6 flex flex-col items-center justify-center text-center gap-2 min-h-[110px] transition-colors duration-300"
             >
-              <span className="font-display text-[15px] font-extrabold text-white leading-tight">
+              <span className="font-display text-[15px] font-extrabold text-on-background leading-tight">
                 {brand.name}
               </span>
               <span className="font-sans text-xs text-steel">{brand.origin}</span>
@@ -66,7 +66,7 @@ export default function Partners() {
 
         {/* Jenis compressor */}
         <div className="border-t border-line-soft pt-12 space-y-8">
-          <h3 className="font-display text-xl font-bold text-white text-center">
+          <h3 className="font-display text-xl font-bold text-on-background text-center">
             Jenis Compressor yang Kami Tangani
           </h3>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">

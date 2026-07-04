@@ -102,7 +102,7 @@ export default function ConsultationModal({
             {/* Header */}
             <div className="px-7 py-5 border-b border-line-soft flex items-center justify-between shrink-0">
               <div>
-                <h3 className="font-display text-lg font-extrabold text-white tracking-tight">
+                <h3 className="font-display text-lg font-extrabold text-on-background tracking-tight">
                   Jadwalkan Konsultasi
                 </h3>
                 <p className="font-sans text-xs text-steel mt-0.5">
@@ -111,7 +111,7 @@ export default function ConsultationModal({
               </div>
               <button
                 onClick={onClose}
-                className="p-2 text-steel hover:text-white hover:bg-white/5 rounded-lg transition-colors cursor-pointer"
+                className="p-2 text-steel hover:text-on-background hover:bg-on-background/5 rounded-lg transition-colors cursor-pointer"
                 aria-label="Tutup"
               >
                 <X className="w-5 h-5" />
@@ -124,7 +124,7 @@ export default function ConsultationModal({
                 <Info className="w-5 h-5 text-electric-blue shrink-0 mt-0.5" />
                 <p className="font-sans text-[13px] text-steel-light leading-relaxed">
                   Isi data singkat di bawah — pesan akan otomatis tersusun dan terkirim
-                  melalui <span className="text-white font-semibold">WhatsApp</span> ke
+                  melalui <span className="text-on-background font-semibold">WhatsApp</span> ke
                   tim kami, sehingga Anda langsung terhubung tanpa menunggu.
                 </p>
               </div>
@@ -144,7 +144,7 @@ export default function ConsultationModal({
                         value={formData.name}
                         onChange={handleChange}
                         placeholder="cth. Andi Wijaya"
-                        className="w-full bg-background border border-line hover:border-steel/50 focus:border-electric-blue text-sm text-white placeholder:text-steel/50 pl-10 pr-4 py-3 rounded-lg outline-none transition-colors"
+                        className="w-full bg-background border border-line hover:border-steel/50 focus:border-electric-blue text-sm text-on-background placeholder:text-steel/50 pl-10 pr-4 py-3 rounded-lg outline-none transition-colors"
                       />
                     </div>
                   </div>
@@ -162,7 +162,7 @@ export default function ConsultationModal({
                         value={formData.company}
                         onChange={handleChange}
                         placeholder="cth. PT Maju Bersama"
-                        className="w-full bg-background border border-line hover:border-steel/50 focus:border-electric-blue text-sm text-white placeholder:text-steel/50 pl-10 pr-4 py-3 rounded-lg outline-none transition-colors"
+                        className="w-full bg-background border border-line hover:border-steel/50 focus:border-electric-blue text-sm text-on-background placeholder:text-steel/50 pl-10 pr-4 py-3 rounded-lg outline-none transition-colors"
                       />
                     </div>
                   </div>
@@ -181,7 +181,7 @@ export default function ConsultationModal({
                       value={formData.phone}
                       onChange={handleChange}
                       placeholder="cth. 0812-3456-7890"
-                      className="w-full bg-background border border-line hover:border-steel/50 focus:border-electric-blue text-sm text-white placeholder:text-steel/50 pl-10 pr-4 py-3 rounded-lg outline-none transition-colors"
+                      className="w-full bg-background border border-line hover:border-steel/50 focus:border-electric-blue text-sm text-on-background placeholder:text-steel/50 pl-10 pr-4 py-3 rounded-lg outline-none transition-colors"
                     />
                   </div>
                 </div>
@@ -195,7 +195,7 @@ export default function ConsultationModal({
                       name="compressorType"
                       value={formData.compressorType}
                       onChange={handleChange}
-                      className="w-full bg-background border border-line hover:border-steel/50 focus:border-electric-blue text-sm text-white px-4 py-3 rounded-lg outline-none transition-colors cursor-pointer"
+                      className="w-full bg-background border border-line hover:border-steel/50 focus:border-electric-blue text-sm text-on-background px-4 py-3 rounded-lg outline-none transition-colors cursor-pointer"
                     >
                       {COMPRESSOR_OPTIONS.map((opt) => (
                         <option key={opt} value={opt}>
@@ -215,7 +215,7 @@ export default function ConsultationModal({
                       value={formData.brand}
                       onChange={handleChange}
                       placeholder="cth. Atlas Copco, Kaeser"
-                      className="w-full bg-background border border-line hover:border-steel/50 focus:border-electric-blue text-sm text-white placeholder:text-steel/50 px-4 py-3 rounded-lg outline-none transition-colors"
+                      className="w-full bg-background border border-line hover:border-steel/50 focus:border-electric-blue text-sm text-on-background placeholder:text-steel/50 px-4 py-3 rounded-lg outline-none transition-colors"
                     />
                   </div>
                 </div>
@@ -228,7 +228,7 @@ export default function ConsultationModal({
                     name="service"
                     value={formData.service}
                     onChange={handleChange}
-                    className="w-full bg-background border border-line hover:border-steel/50 focus:border-electric-blue text-sm text-white px-4 py-3 rounded-lg outline-none transition-colors cursor-pointer"
+                    className="w-full bg-background border border-line hover:border-steel/50 focus:border-electric-blue text-sm text-on-background px-4 py-3 rounded-lg outline-none transition-colors cursor-pointer"
                   >
                     {SERVICE_OPTIONS.map((opt) => (
                       <option key={opt} value={opt}>
@@ -249,7 +249,7 @@ export default function ConsultationModal({
                     value={formData.description}
                     onChange={handleChange}
                     placeholder="cth. Mesin sering overheat di atas 100°C, tekanan turun dari 7 bar ke 4 bar, atau butuh penawaran overhaul."
-                    className="w-full bg-background border border-line hover:border-steel/50 focus:border-electric-blue text-sm text-white placeholder:text-steel/50 px-4 py-3 rounded-lg outline-none transition-colors resize-none"
+                    className="w-full bg-background border border-line hover:border-steel/50 focus:border-electric-blue text-sm text-on-background placeholder:text-steel/50 px-4 py-3 rounded-lg outline-none transition-colors resize-none"
                   />
                 </div>
 

@@ -61,7 +61,7 @@ export default function BeforeAfter() {
           <div className="lg:col-span-5 space-y-8">
             <div className="space-y-5">
               <span className="kicker block">Hasil Overhaul</span>
-              <h2 className="font-display text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-white tracking-tight leading-tight">
+              <h2 className="font-display text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-on-background tracking-tight leading-tight">
                 Dari kondisi kritis, kembali optimal.
               </h2>
               <p className="font-sans text-base text-steel leading-relaxed">
@@ -75,7 +75,7 @@ export default function BeforeAfter() {
                 <li key={point.title} className="flex items-start gap-3.5">
                   <CheckCircle2 className="w-5 h-5 text-electric-blue shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-display text-[15px] font-bold text-white block">
+                    <span className="font-display text-[15px] font-bold text-on-background block">
                       {point.title}
                     </span>
                     <p className="font-sans text-[13px] text-steel leading-relaxed mt-1">
@@ -106,7 +106,7 @@ export default function BeforeAfter() {
               onTouchStart={() => {
                 isDragging.current = true;
               }}
-              className="relative w-full h-[340px] sm:h-[440px] lg:h-[480px] overflow-hidden rounded-2xl border border-line bg-surface shadow-2xl shadow-black/40 select-none cursor-ew-resize"
+              className="relative w-full h-[340px] sm:h-[440px] lg:h-[480px] overflow-hidden rounded-2xl border border-line bg-surface shadow-xl shadow-black/25 select-none cursor-ew-resize"
             >
               {/* Sebelum */}
               <div className="absolute inset-0">
@@ -143,7 +143,7 @@ export default function BeforeAfter() {
                 className="absolute top-0 bottom-0 z-30 w-[3px] bg-white/90 shadow-[0_0_20px_rgba(11,107,251,0.7)]"
                 style={{ left: `${sliderRatio}%` }}
               >
-                <div className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-11 h-11 rounded-full bg-white text-background shadow-2xl flex items-center justify-center cursor-ew-resize hover:scale-110 active:scale-95 transition-transform duration-150">
+                <div className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-11 h-11 rounded-full bg-white text-slate-900 shadow-2xl flex items-center justify-center cursor-ew-resize hover:scale-110 active:scale-95 transition-transform duration-150">
                   <ChevronLeft className="w-4 h-4 -mr-0.5" />
                   <ChevronRight className="w-4 h-4 -ml-0.5" />
                 </div>

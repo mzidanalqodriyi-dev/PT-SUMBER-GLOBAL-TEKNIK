@@ -45,7 +45,7 @@ export default function Stats() {
               <p className="font-display text-4xl sm:text-5xl font-extrabold text-electric-blue tracking-tight">
                 {stat.value}
               </p>
-              <p className="font-display text-[15px] font-bold text-white leading-snug">
+              <p className="font-display text-[15px] font-bold text-on-background leading-snug">
                 {stat.label}
               </p>
               <p className="font-sans text-[13px] text-steel leading-relaxed">{stat.sub}</p>

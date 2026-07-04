@@ -151,7 +151,7 @@ export default function WorkGallery() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
           <div className="lg:col-span-7 space-y-5">
             <span className="kicker block">Galeri Pekerjaan</span>
-            <h2 className="font-display text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-white tracking-tight leading-tight">
+            <h2 className="font-display text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-on-background tracking-tight leading-tight">
               Dokumentasi pengerjaan di lapangan.
             </h2>
           </div>
@@ -187,7 +187,7 @@ export default function WorkGallery() {
 
               <div className="p-6 flex flex-col justify-between flex-grow space-y-4">
                 <div className="space-y-2">
-                  <h3 className="font-display text-base font-bold text-white">
+                  <h3 className="font-display text-base font-bold text-on-background">
                     {item.title}
                   </h3>
                   <p className="font-sans text-[13px] text-steel line-clamp-2 leading-relaxed">
@@ -197,7 +197,7 @@ export default function WorkGallery() {
 
                 <button
                   onClick={() => setSelectedItem(item)}
-                  className="flex items-center gap-2 text-[13px] font-semibold text-electric-blue hover:text-white transition-colors cursor-pointer w-fit"
+                  className="flex items-center gap-2 text-[13px] font-semibold text-electric-blue hover:text-on-background transition-colors cursor-pointer w-fit"
                 >
                   <Eye className="w-4 h-4" />
                   Lihat prosedur kerja
@@ -214,7 +214,7 @@ export default function WorkGallery() {
               <Award className="w-5 h-5" />
             </div>
             <span className="kicker block">Sertifikasi & Kredensial Tim</span>
-            <h3 className="font-display text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight">
+            <h3 className="font-display text-2xl sm:text-3xl font-extrabold text-on-background tracking-tight leading-tight">
               Sertifikasi Kompetensi Resmi
             </h3>
             <p className="font-sans text-sm sm:text-base text-steel leading-relaxed">
@@ -256,7 +256,7 @@ export default function WorkGallery() {
                         Tahun {cert.year}
                       </span>
                     </div>
-                    <h4 className="font-display text-sm font-bold text-white group-hover:text-electric-blue transition-colors leading-snug">
+                    <h4 className="font-display text-sm font-bold text-on-background group-hover:text-electric-blue transition-colors leading-snug">
                       {cert.title}
                     </h4>
                     <p className="font-sans text-[12px] text-steel line-clamp-3 leading-relaxed">
@@ -290,7 +290,7 @@ export default function WorkGallery() {
             >
               <button
                 onClick={() => setSelectedItem(null)}
-                className="absolute top-4 right-4 z-20 p-2 bg-background/70 backdrop-blur-md text-steel hover:text-white border border-line rounded-lg transition-colors cursor-pointer"
+                className="absolute top-4 right-4 z-20 p-2 bg-background/70 backdrop-blur-md text-steel hover:text-on-background border border-line rounded-lg transition-colors cursor-pointer"
                 aria-label="Tutup"
               >
                 <X className="w-5 h-5" />
@@ -310,7 +310,7 @@ export default function WorkGallery() {
                 <div className="p-8 space-y-6">
                   <div className="space-y-2">
                     <span className="kicker block">{selectedItem.category}</span>
-                    <h3 className="font-display text-2xl font-extrabold text-white tracking-tight">
+                    <h3 className="font-display text-2xl font-extrabold text-on-background tracking-tight">
                       {selectedItem.title}
                     </h3>
                   </div>
@@ -320,7 +320,7 @@ export default function WorkGallery() {
                   </p>
 
                   <div className="space-y-3">
-                    <h4 className="font-display text-sm font-bold text-white">
+                    <h4 className="font-display text-sm font-bold text-on-background">
                       Prosedur Standar SGT
                     </h4>
                     <ul className="space-y-2.5">
@@ -361,7 +361,7 @@ export default function WorkGallery() {
             >
               <button
                 onClick={() => setSelectedCert(null)}
-                className="absolute top-4 right-4 z-20 p-2 bg-background/70 backdrop-blur-md text-steel hover:text-white border border-line rounded-lg transition-colors cursor-pointer"
+                className="absolute top-4 right-4 z-20 p-2 bg-background/70 backdrop-blur-md text-steel hover:text-on-background border border-line rounded-lg transition-colors cursor-pointer"
                 aria-label="Tutup"
               >
                 <X className="w-5 h-5" />
@@ -385,11 +385,11 @@ export default function WorkGallery() {
                   </span>
                 </div>
                 <div className="space-y-1">
-                  <h3 className="font-display text-lg font-extrabold text-white">
+                  <h3 className="font-display text-lg font-extrabold text-on-background">
                     {selectedCert.title}
                   </h3>
                   <p className="text-xs text-steel-light">
-                    Penerima: <span className="text-white font-semibold">{selectedCert.recipient}</span>
+                    Penerima: <span className="text-on-background font-semibold">{selectedCert.recipient}</span>
                   </p>
                 </div>
                 <p className="font-sans text-sm text-steel leading-relaxed font-normal">

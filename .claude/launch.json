@@ -3,9 +3,9 @@
   "configurations": [
     {
       "name": "sgt-website",
-      "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
-      "port": 3000
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--port", "3210", "--strictPort"],
+      "port": 3210
     }
   ]
 }

@@ -8,6 +8,15 @@
       content="PT Sumber Global Teknik (SGT) — mitra engineering compressor industri. Preventive maintenance, overhaul, valve repair, dan supply spare part untuk Atlas Copco, Kaeser, BOGE, SIAD, ABC Compressors, Ingersoll Rand, dan merek lainnya. Melayani Jabodetabek, seluruh Indonesia, hingga Asia."
     />
     <title>PT Sumber Global Teknik — Industrial Compressor Engineering Partner</title>
+    <script>
+      // Terapkan tema tersimpan sebelum halaman dirender agar tidak berkedip.
+      // Default: mode gelap (identitas brand SGT).
+      try {
+        if (localStorage.getItem('sgt-theme') === 'light') {
+          document.documentElement.classList.add('light');
+        }
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

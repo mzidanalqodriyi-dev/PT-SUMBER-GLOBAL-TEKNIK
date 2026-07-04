@@ -61,7 +61,7 @@ export default function Hero({ onOpenConsultation }: HeroProps) {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
-              className="font-display text-4xl sm:text-5xl xl:text-[56px] font-extrabold tracking-tight leading-[1.08] text-white"
+              className="font-display text-4xl sm:text-5xl xl:text-[56px] font-extrabold tracking-tight leading-[1.08] text-on-background"
             >
               Keputusan engineering berdasarkan kondisi mesin,{' '}
               <span className="text-electric-blue">bukan penjualan spare part.</span>
@@ -95,7 +95,7 @@ export default function Hero({ onOpenConsultation }: HeroProps) {
 
               <button
                 onClick={() => scrollTo('layanan')}
-                className="px-7 py-4 bg-transparent hover:bg-white/5 border border-line hover:border-steel text-steel-light hover:text-white font-display text-sm font-bold rounded-md transition-all duration-300 flex items-center justify-center gap-2.5 cursor-pointer"
+                className="px-7 py-4 bg-transparent hover:bg-on-background/5 border border-line hover:border-steel text-steel-light hover:text-on-background font-display text-sm font-bold rounded-md transition-all duration-300 flex items-center justify-center gap-2.5 cursor-pointer"
               >
                 Lihat Layanan Kami
                 <ArrowRight className="w-4.5 h-4.5" />
@@ -120,7 +120,7 @@ export default function Hero({ onOpenConsultation }: HeroProps) {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="lg:col-span-6 relative hidden lg:block"
           >
-            <div className="relative rounded-2xl overflow-hidden border border-line shadow-2xl shadow-black/50">
+            <div className="relative rounded-2xl overflow-hidden border border-line shadow-xl shadow-black/25">
               <img
                 src={IMAGES.hero}
                 alt="Engineer SGT sedang menangani compressor industri"
@@ -130,7 +130,7 @@ export default function Hero({ onOpenConsultation }: HeroProps) {
 
               {/* Kartu filosofi di atas gambar */}
               <div className="absolute bottom-6 left-6 right-6 bg-background/85 backdrop-blur-md border border-line rounded-xl p-5">
-                <p className="font-display text-sm font-bold text-white leading-snug">
+                <p className="font-display text-sm font-bold text-on-background leading-snug">
                   &ldquo;Jika masih bisa direpair, kami repair. Jika memang harus diganti,
                   baru kami ganti.&rdquo;
                 </p>
@@ -161,7 +161,7 @@ export default function Hero({ onOpenConsultation }: HeroProps) {
                     <Icon className="w-5 h-5" />
                   </div>
                   <div className="min-w-0">
-                    <h4 className="font-display text-[13px] font-bold text-white leading-tight">
+                    <h4 className="font-display text-[13px] font-bold text-on-background leading-tight">
                       {item.title}
                     </h4>
                     <p className="font-sans text-xs text-steel leading-snug mt-1">

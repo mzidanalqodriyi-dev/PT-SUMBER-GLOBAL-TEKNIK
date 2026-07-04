@@ -15,7 +15,7 @@ export default function CtaSection({ onOpenConsultation }: CtaSectionProps) {
           {/* Info */}
           <div className="lg:col-span-7 space-y-6">
             <span className="kicker block">Konsultasi & Survey Gratis</span>
-            <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-on-background tracking-tight leading-tight">
               Konsultasikan kondisi compressor Anda — tanpa biaya, tanpa kewajiban.
             </h2>
             <p className="font-sans text-base text-steel-light leading-relaxed max-w-xl">
@@ -30,7 +30,7 @@ export default function CtaSection({ onOpenConsultation }: CtaSectionProps) {
                   <ClipboardCheck className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="font-display text-sm font-bold text-white">
+                  <h4 className="font-display text-sm font-bold text-on-background">
                     Survey Gratis Jabodetabek
                   </h4>
                   <p className="font-sans text-[13px] text-steel leading-snug mt-1">
@@ -43,7 +43,7 @@ export default function CtaSection({ onOpenConsultation }: CtaSectionProps) {
                   <Clock className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="font-display text-sm font-bold text-white">
+                  <h4 className="font-display text-sm font-bold text-on-background">
                     Respon Cepat
                   </h4>
                   <p className="font-sans text-[13px] text-steel leading-snug mt-1">
@@ -74,7 +74,7 @@ export default function CtaSection({ onOpenConsultation }: CtaSectionProps) {
               )}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full py-4.5 bg-background/60 hover:bg-background border border-line hover:border-steel text-steel-light hover:text-white font-display text-sm font-bold rounded-xl transition-all duration-300 flex items-center justify-center gap-2.5"
+              className="w-full py-4.5 bg-background/60 hover:bg-background border border-line hover:border-steel text-steel-light hover:text-on-background font-display text-sm font-bold rounded-xl transition-all duration-300 flex items-center justify-center gap-2.5"
             >
               <MessageCircle className="w-5 h-5 text-emerald-400" />
               Chat via WhatsApp
