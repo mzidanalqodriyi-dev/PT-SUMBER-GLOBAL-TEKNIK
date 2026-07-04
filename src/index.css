@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --color-background: #060b16;
+  --color-surface: #0b1424;
+  --color-surface-raised: #101c31;
+  --color-navy: #0a1f44;
+  --color-line: #1b2a44;
+  --color-line-soft: #131f36;
+  --color-electric-blue: #0b6bfb;
+  --color-electric-dim: #0a4fc0;
+  --color-on-background: #f1f5fb;
+  --color-steel: #8fa1bc;
+  --color-steel-light: #c4d0e2;
+
+  --dynamic-title: #ffffff;
+}
+
+:root.light {
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-raised: #f1f5f9;
+  --color-navy: #0a1f44; /* Mempertahankan warna biru navy brand */
+  --color-line: #e2e8f0; /* Lebih halus agar tampilan bersih & elegan */
+  --color-line-soft: #f1f5f9; /* Lebih halus agar tidak kaku */
+  --color-electric-blue: #0b6bfb;
+  --color-electric-dim: #0a4fc0;
+  --color-on-background: #0f172a;
+  --color-steel: #475569;
+  --color-steel-light: #64748b;
+
+  --dynamic-title: #0f172a;
+}
+
+@theme {
+  /* Palet brand SGT: navy gelap, biru elektrik, putih, abu-abu metalik */
+  --color-background: var(--color-background);
+  --color-surface: var(--color-surface);
+  --color-surface-raised: var(--color-surface-raised);
+  --color-navy: var(--color-navy);
+  --color-line: var(--color-line);
+  --color-line-soft: var(--color-line-soft);
+  --color-electric-blue: var(--color-electric-blue);
+  --color-electric-dim: var(--color-electric-dim);
+  --color-on-background: var(--color-on-background);
+  --color-steel: var(--color-steel);
+  --color-steel-light: var(--color-steel-light);
+
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Scrollbar senada tema */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-line);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-electric-blue);
+}
+
+::selection {
+  background: rgba(11, 107, 251, 0.3);
+  color: #ffffff;
+}
+
+/* Garis kisi teknis yang sangat halus — kesan presisi tanpa ramai */
+.tech-grid {
+  background-size: 64px 64px;
+  background-image:
+    linear-gradient(to right, rgba(143, 161, 188, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(143, 161, 188, 0.05) 1px, transparent 1px);
+}
+
+/* Cahaya ambien ringan (pengganti filter blur yang berat di GPU) */
+.glow-blue {
+  background: radial-gradient(circle, rgba(11, 107, 251, 0.1) 0%, transparent 65%);
+}
+.glow-navy {
+  background: radial-gradient(circle, rgba(10, 31, 68, 0.5) 0%, transparent 65%);
+}
+
+/* Label kecil pengantar judul section */
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--color-electric-blue);
+}
+
+/* Overrides untuk mode terang */
+.light .text-white:not(button):not(a):not([class*="bg-electric"]):not([class*="bg-emerald"]):not([class*="bg-electric"] *):not([class*="bg-emerald"] *) {
+  color: var(--dynamic-title) !important;
+}
+
+.light .hover\:text-white:hover:not([class*="bg-electric"]):not([class*="bg-emerald"]):not([class*="bg-electric"] *):not([class*="bg-emerald"] *) {
+  color: var(--dynamic-title) !important;
+}
+
+.light .hover\:bg-white\/5:hover {
+  background-color: rgba(15, 23, 42, 0.04) !important;
+}
+
+.light .hover\:bg-white\/10:hover {
+  background-color: rgba(15, 23, 42, 0.06) !important;
+}
+
+.light [class*="shadow-black"] {
+  box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.06) !important;
+}
+
+.light input,
+.light textarea,
+.light select {
+  color: var(--dynamic-title) !important;
+}
+
+.light .glow-navy {
+  background: radial-gradient(circle, rgba(10, 31, 68, 0.08) 0%, transparent 65%);
+}
+
+.light .glow-blue {
+  background: radial-gradient(circle, rgba(11, 107, 251, 0.08) 0%, transparent 65%);
+}

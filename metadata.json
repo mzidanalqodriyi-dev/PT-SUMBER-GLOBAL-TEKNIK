@@ -1,0 +1,6 @@
+{
+  "name": "PT Sumber Global Teknik",
+  "description": "Website resmi PT Sumber Global Teknik (SGT) — Industrial Compressor Engineering Partner. Maintenance, overhaul, valve repair, dan supply spare part compressor industri untuk Jabodetabek, seluruh Indonesia, hingga Asia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
